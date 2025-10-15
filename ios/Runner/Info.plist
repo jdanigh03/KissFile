@@ -45,5 +45,15 @@
 	<true/>
 	<key>UIApplicationSupportsIndirectInputEvents</key>
 	<true/>
+
+	<!-- Permiso para usar NFC -->
+	<key>NFCReaderUsageDescription</key>
+	<string>Esta aplicación necesita acceso a NFC para leer etiquetas.</string>
+
+	<!-- Formatos de sesión de lectura permitidos -->
+	<key>com.apple.developer.nfc.readersession.formats</key>
+	<array>
+		<string>NDEF</string>
+	</array>
 </dict>
 </plist>
