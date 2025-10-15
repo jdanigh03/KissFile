@@ -1,6 +1,7 @@
 // usuarios.dart
 import 'package:flutter/material.dart';
 import 'package:cloud_firestore/cloud_firestore.dart';
+import 'transferencia_screen.dart';
 
 class UsuarioDetalleScreen extends StatefulWidget {
   final String userId; // Recibimos el ID del usuario desde el Login
@@ -30,6 +31,17 @@ class _UsuarioDetalleScreenState extends State<UsuarioDetalleScreen> {
     return Scaffold(
       appBar: AppBar(
         title: Text('Detalles de la Cuenta'),
+      ),
+      floatingActionButton: FloatingActionButton.extended(
+        onPressed: () {
+          Navigator.of(context).push(
+            MaterialPageRoute(
+              builder: (context) => TransferenciaScreen(userId: widget.userId),
+            ),
+          );
+        },
+        label: Text('Transferir con NFC'),
+        icon: Icon(Icons.nfc),
       ),
       body: FutureBuilder<DocumentSnapshot<Map<String, dynamic>>>(
         future: _userDataFuture,
