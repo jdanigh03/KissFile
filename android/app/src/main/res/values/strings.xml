@@ -1,7 +1,6 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
     <string name="app_name">kiss_file</string>
-    
     <string name="servicedesc">Servicio de Emulación de Tarjeta</string>
     <string name="aiddescription">Descripción del AID para la app bancaria</string>
 
