@@ -461,7 +461,7 @@ class _TransferenciaScreenState extends State<TransferenciaScreen> with TickerPr
                         label: Text("Recibir\nDinero", textAlign: TextAlign.center),
                         onPressed: _isProcessing ? null : _activarModoReceptor,
                         style: ElevatedButton.styleFrom(
-                          padding: EdgeInsets.symmetric(vertical: 20),
+                          padding: EdgeInsets.symmetric(vertical: 19),
                           backgroundColor: Colors.green,
                           shape: RoundedRectangleBorder(
                             borderRadius: BorderRadius.circular(12),
