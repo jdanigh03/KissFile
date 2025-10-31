@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "747188376255",
+    "project_id": "kiss-file",
+    "storage_bucket": "kiss-file.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:747188376255:android:28490c18f221356b7f2c0a",
+        "android_client_info": {
+          "package_name": "com.example.kiss_file"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDpEByAHkE3zGoLs9OyjrZpssMLilAT2uU"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
